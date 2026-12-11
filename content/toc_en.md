@@ -1,5 +1,9 @@
 # Table of Contents
 
+## [Beyond the Monolithic Voice Agent: Orchestrating Specialist Teams with Seamless Agent Handoffs](2026-12-11)
+![Beyond the Monolithic Voice Agent: Orchestrating Specialist Teams with Seamless Agent Handoffs](2026-12-11/header.png)
+Packing every department's prompts, tools, and knowledge into a single voice agent quickly leads to higher latency and conflicting rules. Discover how to move beyond monolithic voice bots by orchestrating teams of specialist agents with Orbitali's Visual Workflow and seamless, context-preserving agent handoffs.
+
 ## [Why Voice Agents Are the Obvious Solution for Restaurants, Hotels, and High-Touch Businesses—and How Orbitali Puts Them to Work](2026-11-06)
 ![Why Voice Agents Are the Obvious Solution for Restaurants, Hotels, and High-Touch Businesses—and How Orbitali Puts Them to Work](2026-11-06/header.png)
 During dinner rush or peak hotel check-in, the phone rings at the exact moment your staff are busy helping guests in person. Discover why AI voice agents are the natural solution for restaurants, hotels, and customer-facing businesses—and how Orbitali makes it effortless to create them and put them to work.

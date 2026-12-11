@@ -1,5 +1,9 @@
 # Tabla de Contenidos
 
+## [Más allá del agente de voz monolítico: cómo orquestar equipos de especialistas con transferencias fluidas entre agentes](2026-12-11)
+![Más allá del agente de voz monolítico: cómo orquestar equipos de especialistas con transferencias fluidas entre agentes](2026-12-11/header.png)
+Concentrar los prompts, herramientas y bases de conocimiento de todos los departamentos en un único agente de voz acaba disparando la latencia y generando instrucciones contradictorias. Descubre cómo ir más allá de los agentes monolíticos orquestando equipos de especialistas con los flujos visuales y las transferencias fluidas con contexto de Orbitali.
+
 ## [Por qué los agentes de voz son la solución evidente para restaurantes, hoteles y negocios de atención presencial — y cómo Orbitali los pone a trabajar](2026-11-06)
 ![Por qué los agentes de voz son la solución evidente para restaurantes, hoteles y negocios de atención presencial — y cómo Orbitali los pone a trabajar](2026-11-06/header.png)
 En pleno servicio de cenas o durante la hora punta de llegadas en un hotel, el teléfono suena justo cuando el personal está atendiendo a los clientes en persona. Descubre por qué los agentes de voz con IA son el aliado evidente para restaurantes, hoteles y negocios de cara al público, y cómo Orbitali hace que sea muy sencillo crearlos y ponerlos a trabajar.

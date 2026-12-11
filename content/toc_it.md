@@ -1,5 +1,9 @@
 # Tabella dei Contenuti
 
+## [Oltre l'agente vocale monolitico: come orchestrare team di specialisti con passaggi di consegne fluidi tra agenti](2026-12-11)
+![Oltre l'agente vocale monolitico: come orchestrare team di specialisti con passaggi di consegne fluidi tra agenti](2026-12-11/header.png)
+Concentrare i prompt, gli strumenti e le knowledge base di ogni reparto in un solo agente vocale fa crescere la latenza e genera istruzioni in conflitto. Scopri come superare i bot monolitici orchestrando team di agenti specialisti con il Workflow visivo e i passaggi di consegne fluidi con contesto di Orbitali.
+
 ## [Perché gli agenti vocali sono la soluzione ovvia per ristoranti, hotel e attività ad alto contatto — e come Orbitali li mette al lavoro](2026-11-06)
 ![Perché gli agenti vocali sono la soluzione ovvia per ristoranti, hotel e attività ad alto contatto — e come Orbitali li mette al lavoro](2026-11-06/header.png)
 Durante il servizio serale al ristorante o nelle ore di punta del check-in in hotel, il telefono squilla proprio mentre il personale assiste gli ospiti presenti in sala. Scopri perché gli agenti vocali IA sono la soluzione naturale per ristoranti, hotel e attività a contatto con il pubblico, e come Orbitali rende semplice crearli e metterli subito al lavoro.
