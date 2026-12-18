@@ -1,5 +1,9 @@
 # Tabla de Contenidos
 
+## [IA de voz con privacidad desde el diseño: aviso obligatorio de IA, procesamiento europeo y control granular de retención](2026-12-18)
+![IA de voz con privacidad desde el diseño: aviso obligatorio de IA, procesamiento europeo y control granular de retención](2026-12-18/header.png)
+La fluidez conversacional gana la demo, pero la confianza y la privacidad deciden si la IA de voz llega a producción. Descubre cómo Orbitali aplica aviso obligatorio de IA en modo fail-closed, procesamiento en Europa, retención granular hasta cero almacenamiento de transcripciones y fronteras limpias con tu backend.
+
 ## [Más allá del agente de voz monolítico: cómo orquestar equipos de especialistas con transferencias fluidas entre agentes](2026-12-11)
 ![Más allá del agente de voz monolítico: cómo orquestar equipos de especialistas con transferencias fluidas entre agentes](2026-12-11/header.png)
 Concentrar los prompts, herramientas y bases de conocimiento de todos los departamentos en un único agente de voz acaba disparando la latencia y generando instrucciones contradictorias. Descubre cómo ir más allá de los agentes monolíticos orquestando equipos de especialistas con los flujos visuales y las transferencias fluidas con contexto de Orbitali.

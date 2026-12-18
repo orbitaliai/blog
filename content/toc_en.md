@@ -1,5 +1,9 @@
 # Table of Contents
 
+## [Privacy-by-Design Voice AI: Mandatory AI Disclosure, European Processing, and Granular Retention Controls](2026-12-18)
+![Privacy-by-Design Voice AI: Mandatory AI Disclosure, European Processing, and Granular Retention Controls](2026-12-18/header.png)
+Conversational speed earns the voice AI demo, but trust and privacy decide whether a system reaches production. Discover how Orbitali enforces fail-closed AI identity disclosure, European regional processing, granular retention down to zero transcript storage, and clean backend boundaries.
+
 ## [Beyond the Monolithic Voice Agent: Orchestrating Specialist Teams with Seamless Agent Handoffs](2026-12-11)
 ![Beyond the Monolithic Voice Agent: Orchestrating Specialist Teams with Seamless Agent Handoffs](2026-12-11/header.png)
 Packing every department's prompts, tools, and knowledge into a single voice agent quickly leads to higher latency and conflicting rules. Discover how to move beyond monolithic voice bots by orchestrating teams of specialist agents with Orbitali's Visual Workflow and seamless, context-preserving agent handoffs.

@@ -1,5 +1,9 @@
 # Tabella dei Contenuti
 
+## [Voice AI con privacy by design: informativa IA obbligatoria, elaborazione in Europa e controllo granulare della conservazione](2026-12-18)
+![Voice AI con privacy by design: informativa IA obbligatoria, elaborazione in Europa e controllo granulare della conservazione](2026-12-18/header.png)
+La fluidità conversazionale conquista la demo, ma fiducia e privacy decidono se un agente vocale arriva in produzione. Scopri come Orbitali applica l'informativa IA obbligatoria fail-closed, l'elaborazione in Europa, la conservazione granulare fino all'azzeramento delle trascrizioni e confini netti con il tuo backend.
+
 ## [Oltre l'agente vocale monolitico: come orchestrare team di specialisti con passaggi di consegne fluidi tra agenti](2026-12-11)
 ![Oltre l'agente vocale monolitico: come orchestrare team di specialisti con passaggi di consegne fluidi tra agenti](2026-12-11/header.png)
 Concentrare i prompt, gli strumenti e le knowledge base di ogni reparto in un solo agente vocale fa crescere la latenza e genera istruzioni in conflitto. Scopri come superare i bot monolitici orchestrando team di agenti specialisti con il Workflow visivo e i passaggi di consegne fluidi con contesto di Orbitali.
