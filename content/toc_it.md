@@ -1,5 +1,9 @@
 # Tabella dei Contenuti
 
+## [La voce oltre la linea telefonica: integrare agenti IA in tempo reale nella tua web app con sessioni effimere](2026-12-25)
+![La voce oltre la linea telefonica: integrare agenti IA in tempo reale nella tua web app con sessioni effimere](2026-12-25/header.png)
+La Voice AI non deve restare confinata dietro un numero di telefono. Scopri come integrare esattamente lo stesso agente vocale in tempo reale di Orbitali — con barge-in naturale, tool webhook, passaggi di consegne tra specialisti e controlli di privacy fail-closed — direttamente nella tua web app tramite sessioni effimere da 60 secondi che tengono le API key al sicuro sul server.
+
 ## [Voice AI con privacy by design: informativa IA obbligatoria, elaborazione in Europa e controllo granulare della conservazione](2026-12-18)
 ![Voice AI con privacy by design: informativa IA obbligatoria, elaborazione in Europa e controllo granulare della conservazione](2026-12-18/header.png)
 La fluidità conversazionale conquista la demo, ma fiducia e privacy decidono se un agente vocale arriva in produzione. Scopri come Orbitali applica l'informativa IA obbligatoria fail-closed, l'elaborazione in Europa, la conservazione granulare fino all'azzeramento delle trascrizioni e confini netti con il tuo backend.

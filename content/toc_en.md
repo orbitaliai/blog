@@ -1,5 +1,9 @@
 # Table of Contents
 
+## [Voice Beyond the Phone Line: Embedding Real-Time AI Agents in Your Browser App with Ephemeral Sessions](2026-12-25)
+![Voice Beyond the Phone Line: Embedding Real-Time AI Agents in Your Browser App with Ephemeral Sessions](2026-12-25/header.png)
+Voice AI doesn't belong only behind a phone number. Discover how to embed the exact same real-time Orbitali voice agent—with full-duplex barge-in, webhook tools, specialist handoffs, and fail-closed privacy controls—directly into your web app using 60-second ephemeral sessions that keep your API keys strictly server-side.
+
 ## [Privacy-by-Design Voice AI: Mandatory AI Disclosure, European Processing, and Granular Retention Controls](2026-12-18)
 ![Privacy-by-Design Voice AI: Mandatory AI Disclosure, European Processing, and Granular Retention Controls](2026-12-18/header.png)
 Conversational speed earns the voice AI demo, but trust and privacy decide whether a system reaches production. Discover how Orbitali enforces fail-closed AI identity disclosure, European regional processing, granular retention down to zero transcript storage, and clean backend boundaries.
